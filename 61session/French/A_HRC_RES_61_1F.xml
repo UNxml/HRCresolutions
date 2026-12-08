@@ -1,0 +1,284 @@
+<akomaNtoso xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0 http://docs.oasis-open.org/legaldocml/akn-core/v1.0/os/part2-specs/schemas/akomantoso30.xsd" xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:akn4un="http://un.org/akn4un">
+  <!--This is an unofficial copy for informational purposes only and prepared from the official electronic file-->
+  <statement name="resolution">
+    <meta>
+      <identification source="#DGACM">
+        <FRBRWork>
+          <FRBRthis value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/"></FRBRuri>
+          <FRBRdate date="2026-03-25" name="adoption"></FRBRdate>
+          <FRBRauthor href="ga" as="author"></FRBRauthor>
+          <FRBRcountry value="un"></FRBRcountry>
+        </FRBRWork>
+        <FRBRExpression>
+          <FRBRthis value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/fra@!main/"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/fra@/"></FRBRuri>
+          <FRBRdate date="2026-03-27" name="publication"></FRBRdate>
+          <FRBRauthor href="ga" as="issuer"></FRBRauthor>
+          <FRBRlanguage language="fra"></FRBRlanguage>
+        </FRBRExpression>
+        <FRBRManifestation>
+          <FRBRthis value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/fra@/!main.xml"></FRBRthis>
+          <FRBRuri value="/akn/un/statement/deliberation/unga-hrc/2026-03-25/61-1/fra@.xml"></FRBRuri>
+          <FRBRdate date="2026-12-08" name="markup"></FRBRdate>
+          <FRBRauthor href="DGACM" as="editor"></FRBRauthor>
+        </FRBRManifestation>
+      </identification>
+      <classification source="DHLAUTH">
+        <keyword value="HUMAN RIGHTS" href="http://metadata.un.org/thesaurus/1002975" showAs="HUMAN RIGHTS" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="MILITARY ACTIVITY" href="http://metadata.un.org/thesaurus/1004117" showAs="MILITARY ACTIVITY" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="IRAN (ISLAMIC REPUBLIC OF)" href="http://metadata.un.org/thesaurus/1003399" showAs="IRAN (ISLAMIC REPUBLIC OF)" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="BAHRAIN" href="http://metadata.un.org/thesaurus/1000492" showAs="BAHRAIN" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="KUWAIT" href="http://metadata.un.org/thesaurus/1003540" showAs="KUWAIT" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="OMAN" href="http://metadata.un.org/thesaurus/1004617" showAs="OMAN" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="QATAR" href="http://metadata.un.org/thesaurus/1005288" showAs="QATAR" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="SAUDI ARABIA" href="http://metadata.un.org/thesaurus/1005712" showAs="SAUDI ARABIA" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="UNITED ARAB EMIRATES" href="http://metadata.un.org/thesaurus/1006784" showAs="UNITED ARAB EMIRATES" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="JORDAN" href="http://metadata.un.org/thesaurus/1003470" showAs="JORDAN" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword value="MARITIME SECURITY" href="http://metadata.un.org/thesaurus/1003939" showAs="MARITIME SECURITY" dictionary="UNBIS Thesaurus"></keyword>
+        <keyword refersTo="agenda" value="1" showAs="Organizational and procedural matters" dictionary="A/HRC/61/1/Rev.1"></keyword>
+      </classification>
+      <workflow source="#un">
+        <step date="2026-03-24" outcome="draftResolution" as="A/HRC/61/L.38" by="Albania, Bahrain, Bosnia and Herzegovina, Estonia, Ethiopia, Greece, Saudi Arabia and Spain" />
+        <step date="0001-01-01" outcome="draftResolutionAdditionalSponsors" by="" />
+        <step date="2026-03-27" outcome="recommendedForAdoption" by="" />
+        <step date="2026-03-27" outcome="adopted" as="Adopted without vote, 45th meeting" by="" />
+      </workflow>
+      <analysis source="#un">
+        <parliamentary>
+          <voting outcome="adoptedWithoutVote">
+            <quorum value=""></quorum>
+          </voting>
+        </parliamentary>
+      </analysis>
+      <references source="#DGACM">
+        <TLCOrganization eId="source" href="/akn/ontology/organization/un/DGACM" showAs="DGACM"></TLCOrganization>
+        <TLCConcept eId="dateOfIssuance" href="/akn/ontology/concept/un/dateOfIssuance" showAs="Date of issuance"></TLCConcept>
+        <TLCConcept eId="dateOfAdoption" href="/akn/ontology/concept/un/dateOfAdoption" showAs="Date of adoption"></TLCConcept>
+        <TLCConcept eId="symbol" href="/akn/ontology/reference/un/symbol" showAs="Symbol"></TLCConcept>
+        <TLCRole eId="publisher" href="/akn/ontology/role/un/publisher" showAs="Publisher"></TLCRole>
+        <TLCRole eId="issuingBody" href="/akn/role/concept/un/issuingBody" showAs="Issuing body"></TLCRole>
+        <TLCRole eId="subsidiaryBody" href="/akn/role/concept/un/subsidiaryBody" showAs="Subsidiary body"></TLCRole>
+        <TLCRole eId="author" href="/akn/ontology/role/un/author" showAs="Author"></TLCRole>
+        <TLCRole eId="editor" href="/akn/ontology/role/un/editor" showAs="Editor"></TLCRole>
+        <TLCRole eId="distribution" href="/akn/ontology/concept/un/generalDistribution" showAs="General distribution"></TLCRole>
+        <TLCOrganization eId="hrc" href="/akn/ontology/organization/un/generalAssembly/humanRightsCouncil" showAs="Human Rights Council"></TLCOrganization>
+        <TLCTerm eId="resolutionTitle" href="/akn/ontology/reference/un/resolutionTitle" showAs="Resolution title"></TLCTerm>
+        <TLCTerm eId="memberState" href="/akn/ontology/organization/un/memberState" showAs="Member State"></TLCTerm>
+        <TLCTerm eId="inFavour" href="/akn/ontology/concept/un/voting/inFavour" showAs="In favour"></TLCTerm>
+        <TLCTerm eId="against" href="/akn/ontology/concept/un/voting/against" showAs="Against"></TLCTerm>
+        <TLCTerm eId="abstaining" href="/akn/ontology/concept/un/voting/abstaining" showAs="Abstaining"></TLCTerm>
+        <TLCTerm eId="french" href="/akn/ontology/concept/un/language/french" showAs="French"></TLCTerm>
+      </references>
+      <presentation source="#un">
+        <akn4un:footerFirstPage>
+          <akn4un:footerFirstPageLeft>
+            <akn4un:internalCode>
+              <docketNumber refersTo="#publicationJobNumber"></docketNumber>
+              <img alt="bar code" class="barCode" src=""></img>
+            </akn4un:internalCode>
+          </akn4un:footerFirstPageLeft>
+          <akn4un:footerFirstPageRight>
+            <img alt="Please recycle" class="image" src="./recylcleLogo.jpg"></img>
+            <img alt="embedded QR code" class="qrCode" src=""></img>
+          </akn4un:footerFirstPageRight>
+        </akn4un:footerFirstPage>
+      </presentation>
+    </meta>
+    <coverPage eId="coverPage_1">
+      <p>
+        <span refersTo="#publisher" class="upperLeft">
+          <docAuthority refersTo="#publisher">Nations Unies</docAuthority>
+        </span>
+      </p>
+      <p class="upperRight">
+        <docNumber refersTo="#symbol">A/HRC/RES/61/1</docNumber>
+      </p>
+      <p class="upperLeft">
+        <img src="logo-un.jpg"></img>
+        <docAuthority refersTo="#issuingBody" class="rightBig">Assemblée générale</docAuthority>
+      </p>
+      <p>
+        <docStatus refersTo="#generalDistribution" class="rightSmall">Distr. générale</docStatus>
+      </p>
+      <p>
+        <docDate date="2026-03-27" class="rightSmall" refersTo="#dateOfIssuance">27 mars 2026</docDate>
+      </p>
+      <p>
+        <inline name="languageOfExpression" refersTo="#French">Français</inline>
+      </p>
+      <p>
+        <inline refersTo="#anglais" name="originalLanguage">Original: anglais</inline>
+      </p>
+      <p>
+        <docAuthority refersTo="#subsidiaryBody">Conseil des droits de l'homme</docAuthority>
+      </p>
+      <p>
+        <session refersTo="#humanRightsCouncil" value="61" eId="coverPage_1__session_1">Soixante et unième session</session>
+      </p>
+      <p>
+        <event refersTo="#session">
+          <date date="2026-02-23" refersTo="#startDate">23 février</date>
+          <date date="2026-03-31" refersTo="#endDate">31 mars 2026</date>
+        </event>
+      </p>
+      <p>
+        <inline title="1" name="agenda item">Point 1 de l’ordre du jour</inline>
+      </p>
+      <p>
+        <inline name="agenda item name">Questions d’organisation et de procédure</inline>
+      </p>
+      <p>
+        <docTitle>Résolution adoptée par le Conseil des droits de l’homme  le 25 mars 2026</docTitle>
+      </p>
+    </coverPage>
+    <preface>
+      <p>
+        <docNumber>61/1.</docNumber>
+        <docTitle refersTo="#resolutionTitle">
+          <span class="bold">	Incidences sur les droits de l’homme des attaques non provoquées  de la République islamique d’Iran contre l’Arabie saoudite, Bahreïn, les Émirats arabes unis, le Koweït, Oman, le Qatar et la Jordanie</span>
+        </docTitle>
+      </p>
+    </preface>
+    <preamble>
+      <formula name="enactingFormula" eId="formula_1">
+        <p xml:space="preserve">
+          <span class="italic">Le Conseil des droits de l’homme,</span>
+        </p>
+      </formula>
+      <container name="Guidé" eId="container_2">
+        <p xml:space="preserve">	<span class="italic">Guidé</span> par les buts et principes énoncés dans la Charte des Nations Unies et par la Déclaration universelle des droits de l’homme et les Pactes internationaux relatifs aux droits de l’homme,</p>
+      </container>
+      <container name="Réaffirmant" eId="container_3">
+        <p xml:space="preserve"> <span class="italic">Réaffirmant </span>que les droits de l’homme sont universels, indivisibles, interdépendants et indissociables,</p>
+      </container>
+      <container name="Rappelant" eId="container_4">
+        <p xml:space="preserve">	<span class="italic">Rappelant </span>les obligations qu’ont tous les États, aux termes de l’Article 2 de la Charte, de s’abstenir, dans leurs relations internationales, de recourir à la menace ou à l’emploi de la force contre l’intégrité territoriale ou l’indépendance politique de tout État, et de régler leurs différends internationaux par des moyens pacifiques,</p>
+      </container>
+      <container name="Rappelant également" eId="container_5">
+        <p xml:space="preserve"> <span class="italic">Rappelant également </span>la Déclaration universelle des droits de l’homme, le droit international des droits de l’homme applicable, y compris les traités internationaux pertinents en la matière, ainsi que le droit international humanitaire applicable, y compris le droit conventionnel et le droit coutumier,</p>
+      </container>
+      <container name="Réaffirmant" eId="container_6">
+        <p xml:space="preserve"> <span class="italic">Réaffirmant </span>que c’est aux États qu’il incombe au premier chef de respecter, de protéger et de réaliser les droits de l’homme,</p>
+      </container>
+      <container name="Rappelant" eId="container_7">
+        <p xml:space="preserve"> <span class="italic">Rappelant</span> les Conventions de Genève de 1949 et leurs Protocoles additionnels, et l’obligation de respecter le droit international humanitaire dans les situations de conflit armé, notamment les principes généraux de distinction, de proportionnalité et de protection des civils et des biens de caractère civil,</p>
+      </container>
+      <container name="Se déclarant préoccupé" eId="container_8">
+        <p xml:space="preserve"> <span class="italic">Se déclarant préoccupé </span>par les actes d’agression visant des États tiers qui ne prennent pas part aux hostilités armées, et réaffirmant qu’il importe de promouvoir des relations de bon voisinage, conformément au droit international, notamment la Charte des Nations Unies,</p>
+      </container>
+      <container name="Rappelant" eId="container_9">
+        <p xml:space="preserve">	<span class="italic">Rappelant</span> la résolution 2817 (2026) du Conseil de Sécurité, du 11 mars 2026, dans laquelle ce dernier a condamné avec la plus grande fermeté les attaques inacceptables perpétrées par la République islamique d’Iran contre les territoires de l’Arabie saoudite, de Bahreïn, des Émirats arabes unis, du Koweït, d’Oman, du Qatar et de la Jordanie et établi que ces actes portaient atteinte au droit international et faisaient peser une grave menace sur la paix et la sécurité internationales, </p>
+      </container>
+      <container name="Réaffirmant" eId="container_10">
+        <p xml:space="preserve"> <span class="italic">Réaffirmant </span>son ferme attachement à l’intégrité territoriale, à la souveraineté et à l’indépendance politique de l’Arabie saoudite, de Bahreïn, des Émirats arabes unis, du Koweït, d’Oman, du Qatar et de la Jordanie, et exprimant sa solidarité avec les pays susmentionnés et leurs populations, </p>
+      </container>
+      <container name="Affirmant" eId="container_11">
+        <p xml:space="preserve">	<span class="italic">Affirmant </span>le droit naturel de légitime défense, individuelle ou collective, face aux déplorables attaques armées menées illégalement par la République islamique d’Iran, droit reconnu par l’Article 51 de la Charte des Nations Unies,</p>
+      </container>
+      <container name="Déplorant" eId="container_12">
+        <p xml:space="preserve">	<span class="italic">Déplorant </span>les attaques non provoquées que la République islamique d’Iran mène délibérément au moyen de missiles et de drones aériens contre des civils et des infrastructures civiles critiques, attaques qui font des victimes civiles et endommagent des biens de caractère civil, dont des aéroports, des ports, des installations énergétiques, des installations de dessalement, des zones résidentielles et des biens nécessaires à la production et à la distribution de denrées alimentaires, rappelant à cet égard l’interdiction des actes ou menaces de violence dont le but principal est de répandre la terreur parmi la population civile, et déplorant également les violations des droits de l’homme qui en découlent, en particulier pour les enfants, les femmes, les personnes âgées et les personnes handicapées,</p>
+      </container>
+      <container name="Affirmant" eId="container_13">
+        <p xml:space="preserve"> <span class="italic">Affirmant </span>que les États sont tenus de prendre des mesures décisives pour prévenir et faire cesser les violations massives et flagrantes des droits de l’homme, notamment celles qui résultent de l’agression et des menaces contre la souveraineté nationale et l’intégrité territoriale,</p>
+      </container>
+      <container name="Rappelant" eId="container_14">
+        <p xml:space="preserve"> <span class="italic">Rappelant </span>que la paix et la sécurité, le développement et les droits de l’homme constituent la clef de voûte du système des Nations Unies et le fondement de la sécurité et du bien-être collectifs, et considérant que le développement, la paix et la sécurité et les droits de l’homme sont intimement liés et se renforcent mutuellement,</p>
+      </container>
+      <container name="Considérant" eId="container_15">
+        <p xml:space="preserve"> <span class="italic">Considérant </span>que l’escalade militaire en cours dans la région a eu, et continuera d’avoir, de graves répercussions sur la jouissance de leurs droits humains par les populations touchées,</p>
+      </container>
+      <container name="Considérant également" eId="container_16">
+        <p xml:space="preserve"> <span class="italic">Considérant également </span>que l’escalade militaire a perturbé la navigation maritime dans le détroit d’Ormouz et que les répercussions de cette situation se font sentir bien au‑delà de la région, notamment sur les marchés de l’énergie, le transport maritime et les chaînes d’approvisionnement mondiales, y compris l’approvisionnement en denrées alimentaires, engrais et biens essentiels dont dépendent les populations, et sachant que ces événements surviennent alors que de nombreuses économies en développement peinent à assurer le service de leur dette, connaissent un rétrécissement de leur marge de manœuvre budgétaire et disposent d’une capacité limitée pour ce qui est d’absorber de nouvelles variations de prix, ce qui pourrait accentuer les pressions économiques et sociales, entraver les progrès en matière de développement durable et nuire à l’exercice des droits de l’homme, notamment le droit à l’alimentation et le droit à un niveau de vie suffisant, qui sont consacrés par le Pacte international relatif aux droits économiques, sociaux et culturels,</p>
+      </container>
+      <container name="Rappelant" eId="container_17">
+        <p xml:space="preserve"> <span class="italic">Rappelant </span>la résolution 552 (1984) du Conseil de sécurité, du 1<sup>er</sup> juin 1984, dans laquelle le Conseil de sécurité a pris en considération l’importance de la région du Golfe pour la paix et la sécurité internationales et ce qu’elle avait d’essentiel pour la stabilité de l’économie mondiale, </p>
+      </container>
+      <container name="Conscient" eId="container_18">
+        <p xml:space="preserve"> <span class="italic">Conscient </span>du rôle crucial que jouent les gens de mer dans le secteur mondial des transports maritimes, qui permet l’acheminement d’environ 90 % du commerce mondial essentiel au fonctionnement normal des sociétés, et contribue ainsi à la réalisation des droits de l’homme,</p>
+      </container>
+    </preamble>
+    <mainBody>
+      <paragraph eId="para_19" class="SingleTxtG">
+        <num>1.</num>
+        <content eId="para_19__content">
+          <p xml:space="preserve"> 	<span class="italic">Condamne </span>avec la plus grande fermeté les attaques inacceptables perpétrées par la République islamique d’Iran contre les territoires de l’Arabie saoudite, de Bahreïn, des Émirats arabes unis, du Koweït, d’Oman, du Qatar et de la Jordanie, lesquelles portent atteinte au droit international et font peser une grave menace sur la paix et la sécurité internationales ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_20" class="SingleTxtG">
+        <num>2.</num>
+        <content eId="para_20__content">
+          <p xml:space="preserve"> 	<span class="italic">Condamne également</span> toutes les violations du droit international, notamment du droit international humanitaire et du droit international des droits de l’homme, auxquelles donnent lieu les attaques menées par la République islamique d’Iran, en particulier celles qui visent des civils et des biens de caractère civil, ainsi que les atteintes à l’exercice des droits de l’homme qui en découlent, et souligne qu’il importe de prendre les mesures voulues aux fins de l’établissement des responsabilités ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_22" class="SingleTxtG">
+        <num>3.</num>
+        <content eId="para_22__content">
+          <p xml:space="preserve"> 	<span class="italic">Condamne en outre </span>toute action ou menace de la République islamique d’Iran contraire au droit international, notamment au droit international de la mer, et visant à fermer, entraver ou perturber de quelque manière que ce soit la navigation internationale dans le détroit d’Ormouz ou à menacer la sûreté maritime dans le détroit de Bab el‑Mandab ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_25" class="SingleTxtG">
+        <num>4.</num>
+        <content eId="para_25__content">
+          <p xml:space="preserve"> 	<span class="italic">Se déclare gravement préoccupé </span>par les attaques iraniennes contre les infrastructures énergétiques, qui risquent d’avoir de graves répercussions sur la jouissance des droits de l’homme, notamment du droit de bénéficier d’un environnement sûr, propre, sain et durable ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_29" class="SingleTxtG">
+        <num>5.</num>
+        <content eId="para_29__content">
+          <p xml:space="preserve"> 	<span class="italic">Affirme </span>que, pour réduire les risques pesant sur le commerce mondial et le développement, y compris les risques pour l’environnement et la sécurité alimentaire, il faut œuvrer à la désescalade et protéger le transport maritime, les ports, les gens de mer et d’autres infrastructures civiles ainsi que continuer à assurer la sécurité des couloirs commerciaux, conformément au droit international et à la liberté de navigation ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_34" class="SingleTxtG">
+        <num>6.</num>
+        <content eId="para_34__content">
+          <p xml:space="preserve"> 	<span class="italic">Note avec inquiétude </span>que les atteintes à la sûreté maritime et à la navigation commerciale dans le détroit d’Ormouz pèsent sur le commerce international, la sécurité énergétique et l’économie mondiale, ce qui entrave l’exercice des droits de l’homme, et souligne qu’il importe de continuer à assurer la sécurité et la sûreté des routes maritimes, conformément au droit international de la mer ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_40" class="SingleTxtG">
+        <num>7.</num>
+        <content eId="para_40__content">
+          <p xml:space="preserve"> 	<span class="italic">Exige </span>que la République islamique d’Iran respecte pleinement la résolution 2817 (2026) du Conseil de sécurité, du 11 mars 2026, et les obligations que lui fait le droit international, notamment le droit international des droits de l’homme et le droit international humanitaire, et cesse immédiatement et sans condition de mener des attaques non provoquées contre l’Arabie saoudite, le Bahreïn, les Émirats arabes unis, le Koweït, Oman, le Qatar et la Jordanie, et de menacer et provoquer ces pays, y compris d’agir par alliés interposés, et demande que les civils et les infrastructures civiles soient protégés ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_47" class="SingleTxtG">
+        <num>8.</num>
+        <content eId="para_47__content">
+          <p xml:space="preserve"> 	<span class="italic">Demande</span> que les civils et les infrastructures civiles soient protégés ;</p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_55" class="SingleTxtG">
+        <num>9.</num>
+        <content eId="para_55__content">
+          <p xml:space="preserve"> 	<span class="italic">Exige </span>que la République islamique d’Iran accorde rapidement à toutes les victimes une réparation intégrale et effective pour tous les préjudices et dommages causés par les attaques qu’elle a commises en Arabie saoudite, à Bahreïn, aux Émirats arabes unis, au Koweït, à Oman, au Qatar et en Jordanie ou contre ces pays ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_64" class="SingleTxtG">
+        <num>10.</num>
+        <content eId="para_64__content">
+          <p xml:space="preserve"> 	<span class="italic">Prie </span>le Haut-Commissaire de lui faire un compte rendu oral, à sa soixante-deuxième session, sur les conséquences sur les droits de l’homme des attaques non provoquées que la République islamique d’Iran mène contre des États qui ne prennent pas part aux hostilités, à savoir l’Arabie saoudite, Bahreïn, les Émirats arabes unis, le Koweït, Oman, le Qatar et la Jordanie ; </p>
+        </content>
+      </paragraph>
+      <paragraph eId="para_74" class="SingleTxtG">
+        <num>11.</num>
+        <content eId="para_74__content">
+          <p xml:space="preserve"> 	<span class="italic">Décide </span>de rester activement saisi de la question.</p>
+        </content>
+      </paragraph>
+    </mainBody>
+    <conclusions eId="conclusions">
+      <p>
+        <event refersTo="#adoption">
+          <location title="45e" refersTo="#adoptionMeeting">45e séance</location>
+          <eol />
+          <docDate date="2026-03-25" refersTo="#adoptionDate">25 mars 2026</docDate>
+        </event>
+      </p>
+      <p>
+        <vote by="#humanRightsCouncil" as="#author">
+          <outcome refersTo="#adoptedWithoutVote">[Adoptée sans vote.]</outcome>
+        </vote>
+      </p>
+    </conclusions>
+  </statement>
+</akomaNtoso>
